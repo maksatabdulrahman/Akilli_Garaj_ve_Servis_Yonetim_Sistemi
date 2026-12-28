@@ -1,6 +1,8 @@
 ============================================================
          AKILLI GARAJ (SMARTGARAGE) OTO TAKİP SİSTEMİ
 ============================================================
+Maksat Abdul Rahman Youtube Linki   : https://youtu.be/n0jmkLSWdh0
+Batıncan Yurtoğlu Youtube linki     : https://youtu.be/9TJTfxXxzOE
 
 1. PROJE HAKKINDA
 Akıllı Garaj; otomotiv servislerindeki araç kabul, durum izleme,
