@@ -1,0 +1,3 @@
+OTOMOBIL|1001|06MRT1453|Toyota|Corolla|2021|58400|3|true|BAKIMDA|2026-12-25|1.6|H|122|true|4|Sedan|470|true|Periyodik Yağ & Filtre Bakımı - Motor yağı, yağ ve polen filtresi değiştirildi.
+OTOMOBIL|1002|06KLM854|Volkswagen|Golf|2018|114200|3|false|KABUL_EDILDI|2026-12-27|1.4|B|150|true|4|Sedan|450|false|Araç servise kabul edildi.
+TICARI|1003|06TRK202|Ford|Transit|2020|142000|4|false|KABUL_EDILDI|2026-12-27|2.0|D|170|false|3.5|2|false|Kargo/Nakliye|Fren & Balata Değişimi - Ön ve arka fren balataları yenilendi.

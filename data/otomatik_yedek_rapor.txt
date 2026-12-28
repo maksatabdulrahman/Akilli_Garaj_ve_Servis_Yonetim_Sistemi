@@ -1,0 +1,12 @@
+=== AKILLI GARAJ OTOMATİK YEDEK RAPORU ===
+Oluşturulma Zamanı: 27.12.2026 18:31:12
+  Toplam Kayıtlı Araç : 3 (Otomobil: 2 | Ticari: 1)
+  Toplam Bakım Kaydı  : 2 (Geciken Bakım: 1)
+  Toplam Servis Cirosu: 8880,00 TL (KDV Dahil)
+
+BÖLÜM              | LİFT 1       | LİFT 2       | LİFT 3       | LİFT 4      
+------------------------------------------------------------------------------
+Mekanik Bölümü     | 06MRT1453    | 06KLM854     | 06TRK202     | BOŞ         
+Elektrik Bölümü    | BOŞ          | BOŞ          | BOŞ          | BOŞ         
+Kaporta & Boya     | BOŞ          | BOŞ          | BOŞ          | BOŞ         
+Toplam Doluluk: 3 / 12 lift
